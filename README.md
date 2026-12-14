@@ -42,6 +42,16 @@ I build practical software, automate repetitive work, and experiment with new te
 
 ---
 
+## Live
+
+| Product | What it is | Open |
+| --- | --- | --- |
+| **Naqsha** | Digital wedding invitations: a design catalogue, RSVP, guest tracking and an admin dashboard, on a Python server and Vercel functions. | [naqsha-invite.vercel.app](https://naqsha-invite.vercel.app) |
+| **Tic-Tac-Toe** | React + TypeScript game with a minimax opponent, score tracking and move history. | [nevuro.github.io/Tic-Tac-Toe](https://nevuro.github.io/Tic-Tac-Toe/) |
+| **Currency Converter** | Static page that converts between currencies with live rates. | [nevuro.github.io/currency-exchange](https://nevuro.github.io/currency-exchange/) |
+
+---
+
 ## Featured Projects
 
 <table>
